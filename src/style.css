@@ -1,0 +1,112 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: 'Khmer OS Siemreap';
+    src: url('/src/assets/fonts/KhmerOSSiemreap.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Khmer OS Battambang';
+    src: url('/src/assets/fonts/KhmerOSBattambang-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Khmer OS Moul';
+    src: url('/src/assets/fonts/KhmerOSMoul.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Khmer OS Fasthand';
+    src: url('/src/assets/fonts/KhmerOSFasthand.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Khmer OS Moulpali';
+    src: url('/src/assets/fonts/KhmerOSMoulpali.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+/* Quill font classes */
+.ql-font-KhmerOSSiemreap {
+    font-family: 'Khmer OS Siemreap', sans-serif;
+}
+
+.ql-font-KhmerOSBattambang {
+    font-family: 'Khmer OS Battambang', sans-serif;
+}
+
+.ql-font-KhmerOSMoul {
+    font-family: 'Khmer OS Moul', sans-serif;
+}
+
+.ql-font-KhmerOSFasthand {
+    font-family: 'Khmer OS Fasthand', sans-serif;
+}
+
+.ql-font-KhmerOSMoulpali {
+    font-family: 'Khmer OS Moulpali', sans-serif;
+}
+
+
+/* Picker labels */
+.ql-snow .ql-picker.ql-font .ql-picker-label[data-value="KhmerOSSiemreap"]::before,
+.ql-snow .ql-picker.ql-font .ql-picker-item[data-value="KhmerOSSiemreap"]::before {
+    content: "Khmer OS Siemreap";
+    font-family: 'Khmer OS Siemreap', sans-serif;
+}
+
+.ql-snow .ql-picker.ql-font .ql-picker-label[data-value="KhmerOSBattambang"]::before,
+.ql-snow .ql-picker.ql-font .ql-picker-item[data-value="KhmerOSBattambang"]::before {
+    content: "Khmer OS Battambang";
+    font-family: 'Khmer OS Battambang', sans-serif;
+}
+
+.ql-snow .ql-picker.ql-font .ql-picker-label[data-value="KhmerOSMoul"]::before,
+.ql-snow .ql-picker.ql-font .ql-picker-item[data-value="KhmerOSMoul"]::before {
+    content: "Khmer OS Moul";
+    font-family: 'Khmer OS Moul', sans-serif;
+}
+
+.ql-snow .ql-picker.ql-font .ql-picker-label[data-value="KhmerOSFasthand"]::before,
+.ql-snow .ql-picker.ql-font .ql-picker-item[data-value="KhmerOSFasthand"]::before {
+    content: "Khmer OS Fasthand";
+    font-family: 'Khmer OS Fasthand', sans-serif;
+}
+
+.ql-snow .ql-picker.ql-font .ql-picker-label[data-value="KhmerOSMoulpali"]::before,
+.ql-snow .ql-picker.ql-font .ql-picker-item[data-value="KhmerOSMoulpali"]::before {
+    content: "Khmer OS Moulpali";
+    font-family: 'Khmer OS Moulpali', sans-serif;
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 0.6s ease-out forwards;
+}
+
+.animation-delay-200 {
+  animation-delay: 0.2s;
+}
+
+.animation-delay-400 {
+  animation-delay: 0.4s;
+}
